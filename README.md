@@ -40,5 +40,3 @@ Here is the open source CGPA Calculator app code for Android Studio (Kotlin)
 
     - Calculate GPA
 
-## Closing Remarks
-The CGPA Calculator app is a simple and effective tool for calculating your CGPA and GPA. By following this guide, you can easily determine your academic performance based on your subjects' grades and credits. If you have any issues or feedback, please send to [madhankumar.c@outlook.com](mailto:madhankumar.c@outlook.com)
